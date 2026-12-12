@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capture-eval"
+version = "0.1.0"
+description = "Capture-aware evaluation and training for network intrusion detection datasets"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Youness Belaadel"}, {name = "Houda Moudni"}, {name = "Hicham Zougagh"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "pandas>=1.5", "scikit-learn>=1.2", "scipy>=1.9"]
+keywords = ["intrusion detection", "IoT", "IoMT", "evaluation", "cross-validation", "data leakage"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

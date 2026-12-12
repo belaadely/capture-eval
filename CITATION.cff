@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying article."
+title: "capture-eval: capture-aware evaluation and training for network intrusion detection datasets"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/belaadely/capture-eval"
+authors:
+  - family-names: Belaadel
+    given-names: Youness
+    affiliation: "TIAD Laboratory, Sultan Moulay Slimane University"
+  - family-names: Moudni
+    given-names: Houda
+  - family-names: Zougagh
+    given-names: Hicham
+keywords: [intrusion detection, IoMT, evaluation, data leakage, grouped cross-validation]
