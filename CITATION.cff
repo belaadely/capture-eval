@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it and the accompanying article."
 title: "capture-eval: capture-aware evaluation and training for network intrusion detection datasets"
 version: 0.1.0
+doi: 10.5281/zenodo.25127929
 license: MIT
 repository-code: "https://github.com/belaadely/capture-eval"
 authors:
