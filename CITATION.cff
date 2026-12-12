@@ -3,6 +3,7 @@ message: "If you use this software, please cite it and the accompanying article.
 title: "capture-eval: capture-aware evaluation and training for network intrusion detection datasets"
 version: 0.1.0
 doi: 10.5281/zenodo.25127929
+date-released: 2026-12-12
 license: MIT
 repository-code: "https://github.com/belaadely/capture-eval"
 authors:
@@ -11,6 +12,20 @@ authors:
     affiliation: "TIAD Laboratory, Sultan Moulay Slimane University"
   - family-names: Moudni
     given-names: Houda
+    affiliation: "TIAD Laboratory, Sultan Moulay Slimane University"
   - family-names: Zougagh
     given-names: Hicham
+    affiliation: "TIAD Laboratory, Sultan Moulay Slimane University"
 keywords: [intrusion detection, IoMT, evaluation, data leakage, grouped cross-validation]
+references:
+  - type: article
+    title: "Capture Leakage in CICIoMT2024 Intrusion Detection: Grouped Evaluation, Resampling Trade-offs and External Assessment"
+    authors:
+      - family-names: Belaadel
+        given-names: Youness
+      - family-names: Moudni
+        given-names: Houda
+      - family-names: Zougagh
+        given-names: Hicham
+    status: submitted
+    year: 2026
